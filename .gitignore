@@ -1,2 +1,5 @@
 # Fuentes del CV (solo se publica el PDF)
 assets/cv/*.odt
+
+# Documentación interna local
+tasks.md
