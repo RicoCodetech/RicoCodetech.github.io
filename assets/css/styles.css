@@ -1099,6 +1099,101 @@ section[id] {
   text-underline-offset: 0.2em;
 }
 
+.oss-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.oss-item {
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.oss-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.oss-badge {
+  padding: 0.28rem 0.6rem;
+  border: 1px solid rgba(53, 224, 161, 0.28);
+  border-radius: 999px;
+  background: rgba(53, 224, 161, 0.08);
+  color: #b8f5de;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.oss-meta {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+
+.oss-item h3 {
+  margin-top: 0.7rem;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.oss-item p {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.oss-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin-top: 0.8rem;
+  padding: 0;
+  list-style: none;
+}
+
+.oss-points li {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.oss-points li + li::before {
+  content: "·";
+  margin-right: 0.45rem;
+  color: var(--accent);
+}
+
+.oss-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.9rem;
+}
+
+.oss-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.oss-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .contact-panel {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
@@ -1426,6 +1521,12 @@ section[id] {
     flex-direction: column;
     gap: 0.5rem;
   }
+
+  .oss-item-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
 }
 
 @media (max-width: 560px) {
@@ -1457,6 +1558,11 @@ section[id] {
 
   .project-links .btn {
     flex: 1 1 auto;
+  }
+
+  .oss-links {
+    flex-direction: column;
+    gap: 0.45rem;
   }
 
   .hero-meta {

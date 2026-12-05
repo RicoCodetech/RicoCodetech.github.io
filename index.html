@@ -132,6 +132,7 @@
           <li><a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
           <li><a href="#tecnologias" data-i18n="nav.tech">Tecnologías</a></li>
           <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+          <li><a href="#open-source" data-i18n="nav.oss">Open Source</a></li>
           <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
         </ul>
       </nav>
@@ -455,6 +456,24 @@
           </div>
         </article>
 
+        <p class="projects-note reveal">
+          <span data-i18n="projects.note">El proyecto Spring Boot con API REST está en camino y tendrá su propia tarjeta cuando esté publicado.</span>
+          <a href="https://github.com/RicoCodetech?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="projects.noteLink">Ver todos mis repositorios</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="open-source" aria-labelledby="oss-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker"><span>04</span><span data-i18n="oss.label">Open Source</span></p>
+          <h2 id="oss-title" data-i18n="oss.title">Contribuciones open source</h2>
+          <p class="section-intro" data-i18n="oss.intro">Contribuciones reales a proyectos de terceros: pull requests revisados y fusionados en la rama de desarrollo, con enlaces al código y al contexto de cada cambio.</p>
+        </div>
+
         <article class="project-card reveal">
           <div class="project-media">
             <div class="terminal" aria-hidden="true">
@@ -477,18 +496,18 @@
 
           <div class="project-body">
             <div class="project-top">
-              <span class="project-badge" data-i18n="projects.oss.badge">Contribución open source</span>
-              <span class="project-type">Open source · Java · <span data-i18n="projects.oss.date">nov. 2026</span></span>
+              <span class="project-badge" data-i18n="oss.badgeMerged">Fusionado</span>
+              <span class="project-type">TelegramBots · Java · <span data-i18n="oss.tb1.date">nov. 2026</span></span>
             </div>
 
-            <h3 data-i18n="projects.oss.title">TelegramBots — fuga de memoria en la deserialización</h3>
-            <p class="project-desc" data-i18n="projects.oss.desc">Contribución aceptada y fusionada en la rama de desarrollo de TelegramBots, la librería Java para bots de Telegram. Sustituí la configuración de Jackson que usaba date como type-id por un deserializador propio, eliminando una caché que crecía con cada mensaje distinto.</p>
+            <h3 data-i18n="oss.tb1.title">TelegramBots — fuga de memoria en la deserialización</h3>
+            <p class="project-desc" data-i18n="oss.tb1.desc">Contribución aceptada y fusionada en la rama de desarrollo de TelegramBots, la librería Java para bots de Telegram. Sustituí la configuración de Jackson que usaba date como type-id por un deserializador propio, eliminando una caché que crecía con cada mensaje distinto.</p>
 
             <ul class="project-points">
-              <li data-i18n="projects.oss.point1">Diagnóstico de una caché de deserializadores sin límite en Jackson</li>
-              <li data-i18n="projects.oss.point2">Deserializador propio para MaybeInaccessibleMessage</li>
-              <li data-i18n="projects.oss.point3">Mediciones: 34 MB → 5 MB retenidos con 300.000 mensajes</li>
-              <li data-i18n="projects.oss.point4">Suite en verde: 733 tests en el módulo meta</li>
+              <li data-i18n="oss.tb1.point1">Diagnóstico de una caché de deserializadores sin límite en Jackson</li>
+              <li data-i18n="oss.tb1.point2">Deserializador propio para MaybeInaccessibleMessage</li>
+              <li data-i18n="oss.tb1.point3">Mediciones: 34 MB → 5 MB retenidos con 300.000 mensajes</li>
+              <li data-i18n="oss.tb1.point4">Suite en verde: 733 tests en el módulo meta</li>
             </ul>
 
             <ul class="tag-list project-tags">
@@ -500,32 +519,50 @@
             </ul>
 
             <div class="project-links">
-              <a class="btn btn-primary btn-sm" href="https://github.com/rubenlagus/TelegramBots/pull/1613" target="_blank" rel="noopener noreferrer" aria-label="Ver PR #1613 en GitHub (se abre en una pestaña nueva)" data-i18n-aria="projects.oss.linkPrAria">
-                <span data-i18n="projects.oss.linkPr">Ver PR #1613</span>
+              <a class="btn btn-primary btn-sm" href="https://github.com/rubenlagus/TelegramBots/pull/1613" target="_blank" rel="noopener noreferrer" aria-label="Ver PR #1613 en GitHub (se abre en una pestaña nueva)" data-i18n-aria="oss.tb1.linkPrAria">
+                <span data-i18n="oss.tb1.linkPr">Ver PR #1613</span>
                 <span aria-hidden="true">↗</span>
               </a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/rubenlagus/TelegramBots/issues/1462" target="_blank" rel="noopener noreferrer" aria-label="Ver issue #1462 en GitHub (se abre en una pestaña nueva)" data-i18n-aria="projects.oss.linkIssueAria">
-                <span data-i18n="projects.oss.linkIssue">Ver issue #1462</span>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/rubenlagus/TelegramBots/issues/1462" target="_blank" rel="noopener noreferrer" aria-label="Ver issue #1462 en GitHub (se abre en una pestaña nueva)" data-i18n-aria="oss.tb1.linkIssueAria">
+                <span data-i18n="oss.tb1.linkIssue">Ver issue #1462</span>
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
         </article>
 
-        <p class="projects-note reveal">
-          <span data-i18n="projects.note">El proyecto Spring Boot con API REST está en camino y tendrá su propia tarjeta cuando esté publicado.</span>
-          <a href="https://github.com/RicoCodetech?tab=repositories" target="_blank" rel="noopener noreferrer">
-            <span data-i18n="projects.noteLink">Ver todos mis repositorios</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-        </p>
+        <ul class="oss-list" aria-label="Contribuciones open source" data-i18n-aria="oss.listLabel">
+          <li class="oss-item reveal">
+            <div class="oss-item-head">
+              <span class="oss-badge" data-i18n="oss.badgeMerged">Fusionado</span>
+              <span class="oss-meta">TelegramBots · Java · 4 archivos · +44/−11 · <span data-i18n="oss.tb2.date">nov. 2026</span></span>
+            </div>
+            <h3 data-i18n="oss.tb2.title">TelegramBots — mensaje de localidad personalizable</h3>
+            <p data-i18n="oss.tb2.desc">Contribución fusionada que permite definir un mensaje propio cuando una Ability no puede usarse por localidad, sustituyendo el texto por defecto. Se conserva al reutilizar la Ability con AbilityBuilder.basedOn(...) y está cubierta por tests.</p>
+            <ul class="oss-points">
+              <li data-i18n="oss.tb2.point1">Mensaje personalizado por Ability con localityViolationMessage(...)</li>
+              <li data-i18n="oss.tb2.point2">Se mantiene con AbilityBuilder.basedOn(...)</li>
+              <li data-i18n="oss.tb2.point3">Tests del mensaje personalizado y de los listados de comandos</li>
+            </ul>
+            <div class="oss-links">
+              <a href="https://github.com/rubenlagus/TelegramBots/pull/1615" target="_blank" rel="noopener noreferrer" aria-label="Ver PR #1615 en GitHub (se abre en una pestaña nueva)" data-i18n-aria="oss.tb2.linkPrAria">
+                <span data-i18n="oss.tb2.linkPr">Ver PR #1615</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/rubenlagus/TelegramBots/issues/1532" target="_blank" rel="noopener noreferrer" aria-label="Ver issue #1532 en GitHub (se abre en una pestaña nueva)" data-i18n-aria="oss.tb2.linkIssueAria">
+                <span data-i18n="oss.tb2.linkIssue">Ver issue #1532</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
     <section class="section" id="contacto" aria-labelledby="contact-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-kicker"><span>04</span><span data-i18n="contact.label">Contacto</span></p>
+          <p class="section-kicker"><span>05</span><span data-i18n="contact.label">Contacto</span></p>
           <h2 id="contact-title" data-i18n="contact.title">¿Hablamos?</h2>
           <p class="section-intro" data-i18n="contact.intro">Busco prácticas o una primera oportunidad como desarrollador backend. Si crees que puedo encajar en tu equipo, revisa mi GitHub y mi LinkedIn, y hablemos.</p>
         </div>
