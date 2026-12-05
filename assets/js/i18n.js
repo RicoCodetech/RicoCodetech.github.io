@@ -87,7 +87,7 @@ window.PORTFOLIO_I18N = {
     "projects.noteLink": "Ver todos mis repositorios",
 
     "oss.label": "Open Source",
-    "oss.title": "Contribuciones open source",
+    "oss.title": "Contribuciones a open source",
     "oss.intro": "Contribuciones reales a proyectos de terceros: pull requests revisados y fusionados en la rama de desarrollo, con enlaces al código y al contexto de cada cambio.",
     "oss.badgeMerged": "Fusionado",
     "oss.listLabel": "Contribuciones open source",
