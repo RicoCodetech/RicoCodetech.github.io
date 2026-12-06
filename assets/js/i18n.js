@@ -110,6 +110,7 @@ window.PORTFOLIO_I18N = {
     "oss.tb2.linkPr": "Ver PR #1615",
     "oss.tb2.linkIssue": "Ver issue #1532",
     "oss.tb2.date": "nov. 2026",
+    "oss.tb2.files": "4 archivos",
     "oss.tb2.linkPrAria": "Ver PR #1615 en GitHub (se abre en una pestaña nueva)",
     "oss.tb2.linkIssueAria": "Ver issue #1532 en GitHub (se abre en una pestaña nueva)",
 
@@ -243,6 +244,7 @@ window.PORTFOLIO_I18N = {
     "oss.tb2.linkPr": "View PR #1615",
     "oss.tb2.linkIssue": "View issue #1532",
     "oss.tb2.date": "Nov 2026",
+    "oss.tb2.files": "4 files",
     "oss.tb2.linkPrAria": "View PR #1615 on GitHub (opens in a new tab)",
     "oss.tb2.linkIssueAria": "View issue #1532 on GitHub (opens in a new tab)",
 
@@ -376,6 +378,7 @@ window.PORTFOLIO_I18N = {
     "oss.tb2.linkPr": "Смотреть PR #1615",
     "oss.tb2.linkIssue": "Смотреть issue #1532",
     "oss.tb2.date": "нояб. 2026",
+    "oss.tb2.files": "4 файла",
     "oss.tb2.linkPrAria": "Смотреть PR #1615 на GitHub (откроется в новой вкладке)",
     "oss.tb2.linkIssueAria": "Смотреть issue #1532 на GitHub (откроется в новой вкладке)",
 
