@@ -39,8 +39,9 @@ Abrir http://localhost:8000.
 
 - `assets/js/i18n.js`: textos en español, inglés y ruso.
 - `robots.txt` y `sitemap.xml`: directrices de indexación para buscadores.
-- `assets/cv/`: colocar aquí el PDF del CV con el nombre `Oscar-Rico-CV.pdf`.
-  Mientras no exista, el botón muestra el aviso "CV próximamente".
+- `assets/cv/`: PDF del CV en `Oscar-Rico-CV.pdf`, enlazado desde el botón
+  con `download`. Si el archivo faltara, el botón vuelve al formulario de
+  contacto y muestra un aviso, sin provocar un 404.
 
 ## Publicación
 
@@ -49,6 +50,4 @@ carpeta raíz. En GitHub: *Settings → Pages → Deploy from a branch → main 
 
 ## Pendientes
 
-- PDF del CV.
-- Email.
 - Tarjeta del proyecto Spring Boot/API REST.

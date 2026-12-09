@@ -1281,19 +1281,13 @@ section[id] {
   color: var(--text);
   font-family: var(--font-mono);
   font-size: 0.95rem;
+  overflow-wrap: anywhere;
 }
 
 .social-card-arrow {
   margin-left: auto;
   color: var(--accent);
   font-size: 1.1rem;
-}
-
-.contact-note {
-  margin-top: 1rem;
-  color: var(--dim);
-  font-size: 0.82rem;
-  text-align: center;
 }
 
 .site-footer {
@@ -1443,10 +1437,6 @@ section[id] {
 
   .contact-panel {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .contact-note {
-    text-align: left;
   }
 }
 
